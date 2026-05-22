@@ -1,0 +1,5 @@
+[HIGH] BRUTE FORCE | IP: 192.168.1.10 | 3 tentatives échouées
+[CRITICAL] SQL INJECTION | IP: 45.12.33.10 | Requête SQL suspecte
+[HIGH] XSS ATTACK | IP: 66.66.66.66 | Code JavaScript détecté
+[MEDIUM] PORT SCAN | IP: 77.77.77.77 | Scan de ports détecté
+[INFO] ADMIN ACCESS | IP: 10.0.0.1 | Connexion administrateur
